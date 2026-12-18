@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xerxes Operator Console — Yenni · Zordic</title>
+<meta name="description" content="Sanitized operator and bot-agent complex diagnostics. Private backend window, simulated by default.">
+<link rel="stylesheet" href="assets/style.css"></head><body><main class="wrap">
+<div class="role">D3M13N 𖤐 CAPSULECRAFT · Private Backend Window</div>
+<h1><span>Xerxes</span> Operator Console</h1>
+<p class="sub">Operator and bot-agent models with complex diagnostics and empowering potentials.
+The backend lives in a <b>private repository</b>; this page is its sanitized window.
+SIMULATED by default — no live device, carrier, database, SFTP, or RF connection,
+and no identifiers or credentials on this page.</p>
+<div class="badge">SIMULATED · external_actions_enabled=false · human_approval_required=true</div>
+
+<section class="grid">
+<article class="card"><div class="role">Operator</div><h2>Xerxes</h2>
+<p class="muted">Human-approval gate: approve, hold, or STOP. Nothing external runs without him.</p>
+<div class="row"><b>Consent</b><span id="consent">NOT GRANTED</span></div>
+<div class="controls"><button id="grant">Grant in-tab consent</button>
+<button class="secondary" id="stop">STOP / revoke</button></div></article>
+
+<article class="card"><div class="role">Bot Agent · Device-Status Model</div><h2>Yenni</h2>
+<p class="muted">SIM, carrier, and uptime shape only.</p>
+<div class="row"><b>SIM slot 1</b><span>T-Mobile · number redacted</span></div>
+<div class="row"><b>SIM slot 2</b><span>Not available</span></div>
+<div class="row"><b>IMEI / EID / serial / MAC / IP</b><span>Redacted, never stored</span></div></article>
+
+<article class="card"><div class="role">Bot Agent · Hosting / Database Model</div><h2>Zordic</h2>
+<p class="muted">SFTP+SSH and MariaDB shape only.</p>
+<div class="row"><b>Protocol</b><span>SFTP + SSH · port 22 · host/user redacted</span></div>
+<div class="row"><b>Database</b><span>MariaDB 11.8 · port 3306 · identifiers redacted</span></div>
+<div class="row"><b>Passwords</b><span>Never in chat, page, or repo</span></div></article>
+</section>
+
+<section class="card" style="margin-top:16px"><div class="role">Complex Diagnostics · z = a + bi</div>
+<h2 style="font-size:22px">Empowering Potentials</h2><div id="diag"></div>
+<p class="muted">a = grounded strength, b = empowering potential. Unverified values route through
+0:ZERO-ADAPTIVE-00 — false is never executed as true.</p></section>
+
+<section class="card" style="margin-top:16px"><div class="role">Private Backend · Operator Only</div>
+<h2 style="font-size:22px">Read the Private Repository</h2>
+<p class="muted">Paste a fine-grained, read-only GitHub token scoped only to the private backend
+repository. It is held in memory for one read, then cleared — never stored or logged.
+Without it, this page stays on the SIMULATED model.</p>
+<input id="token" type="password" autocomplete="off" placeholder="Fine-grained read-only token (in-tab only)">
+<div class="controls"><button id="read">Read private backend</button>
+<button class="secondary" id="pulse">Run simulated pulse</button></div>
+<pre id="log">[boot] Xerxes operator seated.
+[yenni] Device-status model loaded. Identifiers redacted.
+[zordic] Hosting/database model loaded. Credentials absent by design.
+[gate] external_actions_enabled=false — simulation only.</pre></section>
+
+<footer>Attribution: Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT.
+Private backend: SUPRANODE00/xerxes-yenni-zordic-private-backend (private).
+Do not share the original status/hosting screenshots publicly.</footer>
+</main><script src="assets/app.js"></script></body></html>
